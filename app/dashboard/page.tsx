@@ -1,7 +1,9 @@
+import { WidgetItem } from "./components";
+
 export default function DashboardPage(){
     return (
         <div>
-            <h1>Dashboard page</h1>
+            <WidgetItem />
         </div>
     )
 }
