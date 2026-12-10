@@ -23,7 +23,7 @@ export default function DashboardLayout({
         {/* TODO: Fin del <TopMenu /> */}
 
         {/* TODO: Contenido en el Layout.tsx */}
-        <div className="px-6 pt-6">
+        <div className="px-6 pt-6 bg-white pb-5 p-2 m-2">
 
 
           {/* TODO: dashboard/page.tsx  */}

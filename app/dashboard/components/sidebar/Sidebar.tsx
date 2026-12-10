@@ -1,8 +1,10 @@
-import { CiBellOn, CiBookmarkCheck, CiChat1, CiLogout, CiMenuBurger, CiSearch } from 'react-icons/ci';
+import { CiBellOn, CiBookmarkCheck, CiChat1, CiLogout, CiMenuBurger, CiSearch,  } from 'react-icons/ci';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Suspense } from 'react';
 import { SidebarItem } from './SidebarItem';
+import { title } from 'process';
+import { IoCartOutline, IoCodeDownloadOutline } from 'react-icons/io5';
 
 const menuItems = [
     {
@@ -20,6 +22,16 @@ const menuItems = [
         img: <CiBookmarkCheck size={50} />,
         path: "/dashboard/server-todos",
     },
+    {
+        title: "Cookies",
+        img: < IoCodeDownloadOutline size={50} /> ,
+        path: "/dashboard/cookies"
+    },
+    {
+        title: "Products",
+        img: < IoCartOutline size={50} /> ,
+        path: "/dashboard/products"
+    }
 
 ]
 

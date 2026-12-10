@@ -1,8 +1,9 @@
 "use client"
 import { FormEvent, useState } from 'react';
 import { IoTrashOutline } from 'react-icons/io5'
-import * as todoApi from '../helpers/todos'
+//import * as todoApi from '../helpers/todos'
 import { useRouter } from 'next/navigation';
+import { addTodo, deleteTodo } from '../actions/todo-actions';
  
 export const NewTodo = () => { 
 
@@ -10,15 +11,18 @@ export const NewTodo = () => {
     const router = useRouter()
     const onSubmit = async (e: FormEvent) => {
         e.preventDefault();
+        
         if(descripcion.trim().length === 0) return;
-        await todoApi.createTodo(descripcion)
+        
+        await addTodo(descripcion)
         setDescripcion('')
-        router.refresh()
+        //router.refresh()
     }
 
     const eliminarTodosCompletados = async() => {
-        await todoApi.eliminarTodo()
-        router.refresh()
+        //await todoApi.eliminarTodo()
+        //router.refresh()
+        await deleteTodo()
     }
 
   return (
